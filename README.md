@@ -26,7 +26,7 @@ Building reliable systems that connect **servers, networks, hardware, apps, and 
 
 ### ⚡ What I Do
 - **SysAdmin & Virtualization:** Proxmox VE, Proxmox Backup Server (PBS), Ubuntu/Linux, Docker, Nginx, automated backups
-- **Networking & Security:** BGP, OSPF, VLANs, WireGuard, MikroTik, Cisco, Teltonika, SNMP telemetry
+- **Networking & Security:** VLANs, MikroTik, Cisco, Teltonika, SNMP telemetry
 - **App & API Integration:** Laravel (Web & PWA), REST API, ZKBioTime, ONVIF
 - **Industrial IoT:** ESP32/ESP8266, Modbus, MQTT/EMQX, LoRaWAN, Node-RED, Grafana
 - **AI Ops:** Hybrid LLM routing (`9Router`, `LiteLLM`, `Ollama`) & containerized agents
@@ -48,7 +48,6 @@ Building reliable systems that connect **servers, networks, hardware, apps, and 
   <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=eclipsemosquitto&logoColor=white"/>
   <img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white"/>
   <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
-  <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 </p>
 
